@@ -1,0 +1,132 @@
+table Cities
+	lineageTag: f517e4b0-a3b8-9a01-8f69-ebcf56b974de
+
+	/// The distance from the city centre (GPO) that a tenth of residents live beyond, km
+	measure 'Tenth beyond' = SUM ( Cities[tenth_beyond_km] )
+		formatString: 0.0
+		lineageTag: 5f0d0b97-da08-f832-c8a4-abcdd7d67b57
+
+	/// The density the average resident lives at, residents per km², over hexagons 1 km across
+	measure 'People weighted density' = SUM ( Cities[people_weighted_density_1km] )
+		formatString: #,0
+		lineageTag: b159fff7-646d-e559-bae5-356abd1e4c1c
+
+	column city
+		dataType: string
+		lineageTag: 039a69d7-4f07-2240-f1e9-b8a1d78a9181
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column residents
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2cae0f43-e42a-8b47-1d1d-beb9f7038f93
+		summarizeBy: none
+		sourceColumn: residents
+
+		annotation SummarizationSetBy = Automatic
+
+	column half_beyond_km
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6a1a66c8-206b-b17d-e080-c54e162d4d42
+		summarizeBy: none
+		sourceColumn: half_beyond_km
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter_beyond_km
+		dataType: double
+		formatString: 0.0
+		lineageTag: 83162233-88a9-11f7-575f-4c73c26cc1db
+		summarizeBy: none
+		sourceColumn: quarter_beyond_km
+
+		annotation SummarizationSetBy = Automatic
+
+	column tenth_beyond_km
+		dataType: double
+		formatString: 0.0
+		lineageTag: f594c60b-1fd8-2505-a956-ff64e29cc260
+		summarizeBy: none
+		sourceColumn: tenth_beyond_km
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_beyond_20km
+		dataType: double
+		formatString: 0.0
+		lineageTag: 45f6fff3-39e5-7dc1-c706-3d2d94b33fb7
+		summarizeBy: none
+		sourceColumn: pct_beyond_20km
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_beyond_30km
+		dataType: double
+		formatString: 0.0
+		lineageTag: b7589e99-585a-bd64-00ce-6b1274376436
+		summarizeBy: none
+		sourceColumn: pct_beyond_30km
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_beyond_40km
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7ebd414f-504e-5499-648f-45b6b112a4a1
+		summarizeBy: none
+		sourceColumn: pct_beyond_40km
+
+		annotation SummarizationSetBy = Automatic
+
+	column people_weighted_density_1km
+		dataType: int64
+		formatString: #,0
+		lineageTag: 99f957c0-ef79-0820-065c-5207128412bc
+		summarizeBy: none
+		sourceColumn: people_weighted_density_1km
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_at_2500_or_more_1km
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7cafc3ed-8fd0-902c-5772-857b45c5df42
+		summarizeBy: none
+		sourceColumn: pct_at_2500_or_more_1km
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_at_5000_or_more_1km
+		dataType: double
+		formatString: 0.0
+		lineageTag: 54a83c8a-a97c-638c-41f1-3c9f5d8d338b
+		summarizeBy: none
+		sourceColumn: pct_at_5000_or_more_1km
+
+		annotation SummarizationSetBy = Automatic
+
+	column people_weighted_density_mesh_block
+		dataType: int64
+		formatString: #,0
+		lineageTag: ae95d306-994b-bad7-6abf-a651070aa9c6
+		summarizeBy: none
+		sourceColumn: people_weighted_density_mesh_block
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Cities = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(GetFile("cities.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"city", "residents", "half_beyond_km", "quarter_beyond_km", "tenth_beyond_km", "pct_beyond_20km", "pct_beyond_30km", "pct_beyond_40km", "people_weighted_density_1km", "pct_at_2500_or_more_1km", "pct_at_5000_or_more_1km", "people_weighted_density_mesh_block"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"city", type text}, {"residents", Int64.Type}, {"half_beyond_km", type number}, {"quarter_beyond_km", type number}, {"tenth_beyond_km", type number}, {"pct_beyond_20km", type number}, {"pct_beyond_30km", type number}, {"pct_beyond_40km", type number}, {"people_weighted_density_1km", Int64.Type}, {"pct_at_2500_or_more_1km", type number}, {"pct_at_5000_or_more_1km", type number}, {"people_weighted_density_mesh_block", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

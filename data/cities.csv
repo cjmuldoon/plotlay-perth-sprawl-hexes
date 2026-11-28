@@ -1,0 +1,6 @@
+city,gccsa,centre_lat,centre_lng,mesh_blocks,residents,half_beyond_km,quarter_beyond_km,tenth_beyond_km,pct_beyond_20km,pct_beyond_30km,pct_beyond_40km,people_weighted_density_1km,pct_at_2500_or_more_1km,pct_at_5000_or_more_1km,people_weighted_density_mesh_block
+Perth,5GPER,-31.9523,115.8613,21067,2116396,15.9,25.8,42.5,36.6,20,11.9,1989,28.2,0.2,3390
+Sydney,1GSYD,-33.8688,151.2093,49319,5230011,20.7,33.7,49,52.2,30.8,18.7,3873,66,24.1,9113
+Melbourne,2GMEL,-37.8136,144.9631,49586,4917585,20.3,30.8,43.6,50.8,26.2,14.2,2890,55.1,7.6,6363
+Brisbane,3GBRI,-27.4698,153.0251,24235,2526210,18.1,27.6,37.7,45.1,19.6,8.4,2144,30.8,4,4424
+Adelaide,4GADE,-34.9285,138.6007,15797,1386882,12,19.9,29.2,24.6,8.1,1.6,2048,33.6,0,3171

@@ -1,0 +1,18 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","GetFile","Hexagons","Cities","BySize","Bands"]
+
+ref table Hexagons
+ref table Cities
+ref table BySize
+ref table Bands
+
+ref cultureInfo en-US

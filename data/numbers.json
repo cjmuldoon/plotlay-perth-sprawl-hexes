@@ -1,0 +1,287 @@
+{
+ "made": "2026-11-28",
+ "census": "2021 Census of Population and Housing, persons usually resident by mesh block",
+ "cities": {
+  "perth": {
+   "name": "Perth",
+   "gccsa": "5GPER",
+   "centre": [
+    -31.9523,
+    115.8613
+   ],
+   "mesh_blocks": 21067,
+   "residents": 2116396,
+   "half_beyond_km": 15.9,
+   "quarter_beyond_km": 25.8,
+   "tenth_beyond_km": 42.5,
+   "beyond_20": 36.6,
+   "beyond_30": 20,
+   "beyond_40": 11.9,
+   "density": {
+    "1000": {
+     "hexagons": 2318,
+     "hex_km2": 0.866,
+     "people_weighted": 1989,
+     "share_2500": 28.2,
+     "share_5000": 0.2
+    },
+    "1500": {
+     "hexagons": 1342,
+     "hex_km2": 1.949,
+     "people_weighted": 1799,
+     "share_2500": 20.7,
+     "share_5000": 0
+    },
+    "2000": {
+     "hexagons": 911,
+     "hex_km2": 3.464,
+     "people_weighted": 1663,
+     "share_2500": 14.9,
+     "share_5000": 0
+    }
+   },
+   "by_distance": [
+    {
+     "from_km": 0,
+     "to_km": 5,
+     "residents": 167348
+    },
+    {
+     "from_km": 5,
+     "to_km": 10,
+     "residents": 383473
+    },
+    {
+     "from_km": 10,
+     "to_km": 15,
+     "residents": 438381
+    },
+    {
+     "from_km": 15,
+     "to_km": 20,
+     "residents": 351693
+    },
+    {
+     "from_km": 20,
+     "to_km": 25,
+     "residents": 225040
+    },
+    {
+     "from_km": 25,
+     "to_km": 30,
+     "residents": 127252
+    },
+    {
+     "from_km": 30,
+     "to_km": 35,
+     "residents": 95149
+    },
+    {
+     "from_km": 35,
+     "to_km": 40,
+     "residents": 77203
+    },
+    {
+     "from_km": 40,
+     "to_km": 45,
+     "residents": 75539
+    },
+    {
+     "from_km": 45,
+     "to_km": 50,
+     "residents": 34019
+    },
+    {
+     "from_km": 50,
+     "to_km": 55,
+     "residents": 25485
+    },
+    {
+     "from_km": 55,
+     "to_km": 60,
+     "residents": 19146
+    },
+    {
+     "from_km": 60,
+     "to_km": 65,
+     "residents": 22786
+    },
+    {
+     "from_km": 65,
+     "to_km": 70,
+     "residents": 43258
+    }
+   ]
+  },
+  "sydney": {
+   "name": "Sydney",
+   "gccsa": "1GSYD",
+   "centre": [
+    -33.8688,
+    151.2093
+   ],
+   "mesh_blocks": 49319,
+   "residents": 5230011,
+   "half_beyond_km": 20.7,
+   "quarter_beyond_km": 33.7,
+   "tenth_beyond_km": 49,
+   "beyond_20": 52.2,
+   "beyond_30": 30.8,
+   "beyond_40": 18.7,
+   "density": {
+    "1000": {
+     "hexagons": 3968,
+     "hex_km2": 0.866,
+     "people_weighted": 3873,
+     "share_2500": 66,
+     "share_5000": 24.1
+    },
+    "1500": {
+     "hexagons": 2297,
+     "hex_km2": 1.949,
+     "people_weighted": 3495,
+     "share_2500": 61.5,
+     "share_5000": 22.2
+    },
+    "2000": {
+     "hexagons": 1533,
+     "hex_km2": 3.464,
+     "people_weighted": 3235,
+     "share_2500": 59.7,
+     "share_5000": 20.7
+    }
+   }
+  },
+  "melbourne": {
+   "name": "Melbourne",
+   "gccsa": "2GMEL",
+   "centre": [
+    -37.8136,
+    144.9631
+   ],
+   "mesh_blocks": 49586,
+   "residents": 4917585,
+   "half_beyond_km": 20.3,
+   "quarter_beyond_km": 30.8,
+   "tenth_beyond_km": 43.6,
+   "beyond_20": 50.8,
+   "beyond_30": 26.2,
+   "beyond_40": 14.2,
+   "density": {
+    "1000": {
+     "hexagons": 4376,
+     "hex_km2": 0.866,
+     "people_weighted": 2890,
+     "share_2500": 55.1,
+     "share_5000": 7.6
+    },
+    "1500": {
+     "hexagons": 2563,
+     "hex_km2": 1.949,
+     "people_weighted": 2658,
+     "share_2500": 49.1,
+     "share_5000": 6.4
+    },
+    "2000": {
+     "hexagons": 1764,
+     "hex_km2": 3.464,
+     "people_weighted": 2531,
+     "share_2500": 43.5,
+     "share_5000": 5.6
+    }
+   }
+  },
+  "brisbane": {
+   "name": "Brisbane",
+   "gccsa": "3GBRI",
+   "centre": [
+    -27.4698,
+    153.0251
+   ],
+   "mesh_blocks": 24235,
+   "residents": 2526210,
+   "half_beyond_km": 18.1,
+   "quarter_beyond_km": 27.6,
+   "tenth_beyond_km": 37.7,
+   "beyond_20": 45.1,
+   "beyond_30": 19.6,
+   "beyond_40": 8.4,
+   "density": {
+    "1000": {
+     "hexagons": 3627,
+     "hex_km2": 0.866,
+     "people_weighted": 2144,
+     "share_2500": 30.8,
+     "share_5000": 4
+    },
+    "1500": {
+     "hexagons": 2232,
+     "hex_km2": 1.949,
+     "people_weighted": 1927,
+     "share_2500": 26.6,
+     "share_5000": 3
+    },
+    "2000": {
+     "hexagons": 1583,
+     "hex_km2": 3.464,
+     "people_weighted": 1801,
+     "share_2500": 20.3,
+     "share_5000": 3.1
+    }
+   }
+  },
+  "adelaide": {
+   "name": "Adelaide",
+   "gccsa": "4GADE",
+   "centre": [
+    -34.9285,
+    138.6007
+   ],
+   "mesh_blocks": 15797,
+   "residents": 1386882,
+   "half_beyond_km": 12,
+   "quarter_beyond_km": 19.9,
+   "tenth_beyond_km": 29.2,
+   "beyond_20": 24.6,
+   "beyond_30": 8.1,
+   "beyond_40": 1.6,
+   "density": {
+    "1000": {
+     "hexagons": 1515,
+     "hex_km2": 0.866,
+     "people_weighted": 2048,
+     "share_2500": 33.6,
+     "share_5000": 0
+    },
+    "1500": {
+     "hexagons": 910,
+     "hex_km2": 1.949,
+     "people_weighted": 1911,
+     "share_2500": 26.4,
+     "share_5000": 0
+    },
+    "2000": {
+     "hexagons": 644,
+     "hex_km2": 3.464,
+     "people_weighted": 1803,
+     "share_2500": 19.9,
+     "share_5000": 0
+    }
+   }
+  }
+ },
+ "grid": {
+  "hexagons": 3562,
+  "with_residents": 1341,
+  "land_km2": 6420,
+  "residents": 2116396,
+  "half_in_hexagons": 231,
+  "half_land_km2": 433,
+  "dense_2000": {
+   "hexagons": 195,
+   "residents": 929134,
+   "land_km2": 367,
+   "share": 43.9
+  }
+ }
+}

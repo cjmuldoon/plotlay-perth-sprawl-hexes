@@ -1,0 +1,40 @@
+Perth as hexagons: where 2.1 million people live
+Greater Perth's 2021 Census residents in hexagons, and how spread out Perth is next to Sydney, Melbourne, Brisbane
+and Adelaide.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+This repository contains code, data we made, and data from the source below.
+
+CODE
+  The notebook, the scripts and the Power BI project (its Power Query, DAX and report files) are licensed under the
+  MIT licence (LICENSE).
+
+DATA (data/)
+  Everything in data/ is made from Australian Bureau of Statistics data and is licensed under Creative Commons
+  Attribution 4.0 International. Please credit: "Perth as hexagons: Plotlay (getplotlay.com), based on ABS data
+  (2021 Census mesh block counts, ASGS Edition 3), CC BY 4.0".
+
+VISUALS (visuals/)
+  The figures are drawn by the notebook from data/. They are licensed under Creative Commons Attribution 4.0
+  International. Keep this credit with them: "Plotlay (getplotlay.com). Based on ABS data, CC BY 4.0."
+
+UPSTREAM SOURCES AND CHANGES
+  Australian Bureau of Statistics: 2021 Census of Population and Housing, persons usually resident by mesh block
+    (Mesh Block Counts 2021), and ASGS Edition 3 mesh blocks and Greater Capital City Statistical Areas.
+    Creative Commons Attribution 4.0. https://www.abs.gov.au
+    Changes: each mesh block's residents placed at the block's area-weighted centroid; distances from each city's
+    GPO; residents summed into hexagons; densities and people-weighted densities worked out by us; the Greater Perth
+    outline simplified.
+
+POWER BI MAP CONTEXT
+  The Shape Map in powerbi/ draws Greater Perth round the hexagons in a pale ground tone
+  (Australian Bureau of Statistics, ASGS Edition 3, Greater Capital City Statistical Areas 2021, CC BY 4.0).
+
+NOT INCLUDED
+  The mesh block outlines (data/mesh_blocks_perth.csv has Perth's centroids only) and the other cities' mesh blocks.
+  Plotlay's engine, which the scripts need, is not published as code and is not here. This is independent work using
+  open data, not endorsed by the Australian Bureau of Statistics.
+
+THIRD-PARTY SOFTWARE
+  The notebook uses pandas, GeoPandas, Shapely, pyproj and Matplotlib (installed from python/requirements.txt, each
+  under its own licence).
